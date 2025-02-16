@@ -1,1 +1,1 @@
-A nextjs- tailwind Hulu clone using server side rendering for data fetching. The build uses movieDb as the data source.
+A Hulu clone built with Next.js and Tailwind CSS, using Server-Side Rendering (SSR) to fetch data from The Movie Database (TMDb) API.
